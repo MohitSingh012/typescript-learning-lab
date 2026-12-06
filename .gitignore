@@ -1,0 +1,22 @@
+
+# Dependencies
+node_modules/
+
+# Compiled JavaScript output
+dist/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Logs
+*.log
+npm-debug.log*
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# IDE settings
+.vscode/
+.idea/
